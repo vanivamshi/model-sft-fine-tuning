@@ -1,0 +1,17 @@
+# Generation / eval (GPU machine)
+vllm>=0.6.3
+lm-eval[vllm]>=0.4.5
+
+# Training
+torch>=2.4
+transformers>=4.46
+trl>=0.19
+accelerate>=1.0
+peft>=0.13
+datasets>=3.0
+
+# Verification / filtering
+sympy>=1.13
+pytest>=8.0
+datasketch>=1.6
+tqdm
